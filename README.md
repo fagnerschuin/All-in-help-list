@@ -1,5 +1,16 @@
 # American Neighbors Help List Fund
 
-Single-page website for American Neighbors Help List Fund (A.N.H.L.F.), Woodland Hills, CA.
+Website for American Neighbors Help List Fund (A.N.H.L.F.), Woodland Hills, CA.
 
-Open `index.html` in a browser — no build step. Fonts load from Google Fonts; hero videos stream from a CDN.
+Plain static HTML — no build step. Open any page in a browser.
+
+| Page | File |
+|---|---|
+| Home | `index.html` |
+| About | `about.html` |
+| How it works | `how-it-works.html` |
+| Recipients | `recipients.html` |
+| Give | `give.html` |
+| Contact | `contact.html` |
+
+Shared styles live in `assets/styles.css` and shared behaviour (waving flag, mobile menu, scroll reveals) in `assets/main.js`. Photos are in `images/`.
