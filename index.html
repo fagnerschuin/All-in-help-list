@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>American Neighbors Help List Fund — Woodland Hills, CA</title>
+<meta name="description" content="American Neighbors Help List Fund (A.N.H.L.F.) collects charitable contributions to send random stimulus payments to people living paycheck to paycheck, nationwide. Based in Woodland Hills, California.">
+<meta property="og:title" content="American Neighbors Help List Fund">
+<meta property="og:description" content="Neighbors chipping in, so someone living paycheck to paycheck gets a little breathing room.">
+<meta name="theme-color" content="#14111c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314111c'/%3E%3Cpath d='M9 17l5 5 9-11' fill='none' stroke='%23f08a5d' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"NGO","name":"American Neighbors Help List Fund","alternateName":"A.N.H.L.F.","url":"https://www.allinhelplist.com/","telephone":"+1-800-234-5532","email":"info@allinhelplist.com","address":{"@type":"PostalAddress","streetAddress":"21550 West Oxnard Street","addressLocality":"Woodland Hills","addressRegion":"CA","postalCode":"91367","addressCountry":"US"},"sameAs":["https://www.facebook.com/allinhelplist/","https://www.yelp.com/biz/american-neighbors-help-list-fund-woodland-hills","https://www.bbb.org/us/ca/woodland-hills/profile/not-elsewhere-classified/american-neighbors-help-list-fund-1216-1000055912"]}
+</script>
+<style>
+html,body{background:#14111c}
+:root{
+  --night:#14111c; --night-2:#1c1826;
+  --paper:#f6f1e8; --paper-2:#ede5d8;
+  --ink:#17151d; --ink-60:rgba(23,21,29,.62); --ink-40:rgba(23,21,29,.42); --rule:rgba(23,21,29,.14);
+  --cream:#f6f1e8; --cream-80:rgba(246,241,232,.82); --cream-60:rgba(246,241,232,.62); --cream-15:rgba(246,241,232,.15);
+  --ember:#f08a5d; --ember-ink:#c4532a;
+  --serif:"Instrument Serif",Georgia,serif;
+  --sans:"Inter",system-ui,-apple-system,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --gut:clamp(20px,4.4vw,64px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{overflow-x:clip;scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:400 16px/1.6 var(--sans);letter-spacing:-.01em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
+::selection{background:rgba(240,138,93,.35)}
+a{color:inherit}
+img,video,svg{display:block}
+:focus-visible{outline:2px solid var(--ember);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:12px;background:var(--cream);color:var(--ink);padding:10px 16px;border-radius:999px;z-index:100}
+.skip:focus{left:12px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 var(--gut)}
+.label{font:500 12px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.serif{font-family:var(--serif);font-weight:400}
+em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:12px;border-radius:999px;font:500 15px/1 var(--sans);text-decoration:none;padding:8px 8px 8px 24px;transition:transform .2s var(--ease),background .25s,color .25s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn .dot{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;transition:transform .3s var(--ease)}
+.btn:hover .dot{transform:translateX(2px) rotate(-45deg)}
+.btn-solid{background:var(--cream);color:var(--ink)}
+.btn-solid .dot{background:var(--ember);color:var(--ink)}
+.btn-ghost{color:var(--cream);padding:14px 4px;gap:8px}
+.btn-ghost span{border-bottom:1px solid var(--cream-60);padding-bottom:3px}
+.btn-dark{background:var(--ink);color:var(--cream)}
+.btn-dark .dot{background:var(--ember);color:var(--ink)}
+
+/* ---------- Nav ---------- */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;padding:18px var(--gut);display:flex;align-items:center;justify-content:space-between;transition:background .35s,backdrop-filter .35s,padding .35s}
+.nav.scrolled{background:rgba(20,17,28,.72);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--cream)}
+.mark{width:40px;height:40px;border-radius:50%;border:1px solid var(--cream-15);background:rgba(246,241,232,.06);display:grid;place-items:center;backdrop-filter:blur(8px)}
+.brand-name{font:500 15px/1.1 var(--sans);letter-spacing:-.015em}
+.brand-name small{display:block;font:500 10px/1.4 var(--sans);letter-spacing:.2em;color:var(--cream-60);text-transform:uppercase}
+.links{display:flex;gap:4px;align-items:center}
+.links a.l{color:var(--cream-80);text-decoration:none;font-size:14px;padding:10px 14px;border-radius:999px;transition:color .2s,background .2s}
+.links a.l:hover{color:var(--cream);background:rgba(246,241,232,.08)}
+.links .btn{margin-left:10px;padding:10px 20px;font-size:14px}
+@media (max-width:860px){.links a.l{display:none}}
+@media (max-width:420px){.brand-name small{display:none}}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;height:100vh;height:100dvh;min-height:620px;color:var(--cream);overflow:hidden;background:var(--night)}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;opacity:0;transform:scale(1.06);transition:opacity .6s ease,transform 1.8s var(--ease)}
+.hero video.on{opacity:1;transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,17,28,.45) 0%,rgba(20,17,28,0) 28%,rgba(20,17,28,0) 45%,rgba(20,17,28,.55) 75%,#14111c 100%);pointer-events:none}
+.grain{position:absolute;inset:0;z-index:2;opacity:.09;pointer-events:none;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero-in{position:relative;z-index:3;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:0 var(--gut) clamp(40px,7vh,80px);max-width:1440px;margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--cream-80);margin-bottom:22px;text-shadow:0 2px 16px rgba(0,0,0,.3)}
+.eyebrow::before{content:"";width:32px;height:1px;background:var(--cream-60)}
+.h1{font-family:var(--serif);font-weight:400;font-size:clamp(48px,8.6vw,132px);line-height:.92;letter-spacing:-.035em;margin:0;text-shadow:0 16px 38px rgba(0,0,0,.3);max-width:12ch}
+.h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.h1 .line>span{display:inline-block}
+.h1 i{color:#f7c9ad}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:32px;flex-wrap:wrap}
+.lede{max-width:30rem;margin:0;font-size:clamp(15.5px,1.25vw,18px);line-height:1.55;color:var(--cream-80);text-shadow:0 2px 18px rgba(0,0,0,.42)}
+.cta{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.hero-meta{display:flex;gap:28px;margin-top:40px;padding-top:20px;border-top:1px solid var(--cream-15);color:var(--cream-60);font-size:13px;flex-wrap:wrap}
+.hero-meta b{color:var(--cream);font-weight:500}
+@media (max-width:560px){.h1{font-size:clamp(54px,15.5vw,64px)}.eyebrow{font-size:11px;letter-spacing:.16em}.eyebrow::before{width:20px}.cta{width:100%}.cta .btn-solid{flex:1;justify-content:space-between}.hero-meta{gap:10px 20px}}
+
+/* entrance */
+.rise{opacity:0;transform:translateY(24px);filter:blur(8px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}
+.h1 .line>span{transform:translateY(110%);transition:transform 1.1s var(--ease)}
+.ready .rise{opacity:1;transform:none;filter:none}
+.ready .h1 .line>span{transform:none}
+
+/* ---------- Sections ---------- */
+.sheet{position:relative;z-index:5;background:var(--paper);border-radius:44px 44px 0 0;margin-top:-44px}
+section{padding:clamp(96px,12vw,168px) 0}
+.sec-head{display:grid;grid-template-columns:minmax(0,26%) 1fr;gap:32px;align-items:start;margin-bottom:clamp(48px,6vw,88px)}
+.idx{color:var(--ink-40);display:flex;align-items:center;gap:12px;padding-top:14px}
+.idx::after{content:"";width:48px;height:1px;background:var(--ink-40)}
+.h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.6vw,84px);line-height:.98;letter-spacing:-.03em;margin:0;max-width:16ch}
+.h2 i{color:var(--ember-ink)}
+.body-lg{font-size:clamp(17px,1.5vw,20px);line-height:1.6;color:var(--ink-60);max-width:34rem;margin:28px 0 0}
+@media (max-width:760px){.sec-head{grid-template-columns:1fr;gap:16px}.idx{padding-top:0}}
+
+/* Mission */
+.mission-grid{display:grid;grid-template-columns:minmax(0,26%) 1fr;gap:32px;align-items:start}
+.pull{font-family:var(--serif);font-size:clamp(28px,3.2vw,46px);line-height:1.18;letter-spacing:-.02em;margin:0;max-width:24ch}
+.pull .m{color:var(--ink-40)}
+@media (max-width:760px){.mission-grid{grid-template-columns:1fr}}
+
+/* The help list — signature */
+.list-sec{background:var(--paper-2)}
+.ledger{position:relative;background:#fbf8f2;border-radius:28px;padding:clamp(28px,4.5vw,64px);box-shadow:0 0 0 .5px rgba(0,0,0,.05),0 18px 50px rgba(23,21,29,.08);overflow:hidden}
+.ledger::before{content:"";position:absolute;top:0;bottom:0;left:clamp(56px,7vw,96px);width:1px;background:rgba(196,83,42,.35)}
+.ledger-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-left:clamp(36px,5.2vw,72px);margin-bottom:18px;color:var(--ink-40);flex-wrap:wrap}
+.ledger-top .serif{font-size:clamp(26px,2.6vw,36px);color:var(--ink);letter-spacing:-.02em}
+.ledger ol{list-style:none;margin:0;padding:0;counter-reset:n}
+.ledger li{counter-increment:n;position:relative;display:grid;grid-template-columns:clamp(36px,5.2vw,72px) 1fr auto;align-items:center;gap:0 16px;padding:clamp(14px,1.6vw,20px) 0;border-bottom:1px solid var(--rule)}
+.ledger li::before{content:counter(n,decimal-leading-zero);font:500 12px/1 var(--sans);letter-spacing:.12em;color:var(--ink-40)}
+.item{position:relative;justify-self:start;font-family:var(--serif);font-size:clamp(24px,3vw,44px);line-height:1.1;letter-spacing:-.02em}
+.item::after{content:"";position:absolute;left:-4px;right:-4px;top:55%;height:3px;border-radius:2px;background:var(--ember);transform:scaleX(0);transform-origin:left;transition:transform .8s var(--ease)}
+.tick{width:34px;height:34px;border-radius:50%;border:1px solid var(--rule);display:grid;place-items:center;color:transparent;transition:background .4s var(--ease),color .4s,border-color .4s,transform .5s cubic-bezier(.34,1.56,.64,1);transform:scale(.8)}
+.ledger li.done .item::after{transform:scaleX(1)}
+.ledger li.done .item{color:var(--ink-60)}
+.ledger li.done .tick{background:var(--ink);border-color:var(--ink);color:var(--ember);transform:scale(1)}
+.ledger-foot{padding-left:clamp(36px,5.2vw,72px);margin-top:26px;color:var(--ink-60);font-size:15px;max-width:40rem}
+
+/* How it works */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:#fbf8f2;border:1px solid var(--rule);border-radius:28px;padding:32px 30px 34px;display:flex;flex-direction:column;min-height:330px}
+.step .no{font-family:var(--serif);font-style:italic;font-size:64px;line-height:.8;color:var(--ember-ink);letter-spacing:-.03em}
+.step h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,2.4vw,34px);line-height:1.05;letter-spacing:-.02em;margin:auto 0 12px}
+.step p{margin:0;color:var(--ink-60);font-size:15.5px;max-width:32ch}
+@media (max-width:900px){.steps{grid-template-columns:1fr}.step{min-height:0}.step h3{margin-top:48px}}
+
+/* Two doors */
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.door{position:relative;border-radius:32px;padding:clamp(32px,4vw,52px);min-height:460px;display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
+.door.give{background:var(--ink);color:var(--cream)}
+.door.give video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.55}
+.door.give::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,17,28,.2),rgba(20,17,28,.85))}
+.door.list{background:var(--ember);color:var(--ink)}
+.door .label{opacity:.7}
+.door h3{font-family:var(--serif);font-weight:400;font-size:clamp(38px,4.2vw,64px);line-height:.98;letter-spacing:-.03em;margin:auto 0 16px;max-width:12ch}
+.door p{margin:0 0 28px;max-width:30rem;font-size:16px;line-height:1.55;opacity:.82}
+@media (max-width:900px){.doors{grid-template-columns:1fr}.door{min-height:400px}}
+
+/* Find us */
+.find{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--rule)}
+.find a{display:flex;flex-direction:column;gap:10px;padding:30px 24px 30px 0;text-decoration:none;border-bottom:1px solid var(--rule);transition:color .2s}
+.find a+a{padding-left:24px;border-left:1px solid var(--rule)}
+.find .serif{font-size:clamp(28px,2.6vw,38px);line-height:1;letter-spacing:-.02em;display:flex;justify-content:space-between;align-items:center}
+.find .serif svg{transition:transform .3s var(--ease)}
+.find a:hover .serif svg{transform:rotate(-45deg)}
+.find a:hover{color:var(--ember-ink)}
+.find small{color:var(--ink-60);font-size:14px}
+.note{margin-top:28px;font-size:13.5px;color:var(--ink-40);max-width:48rem}
+@media (max-width:760px){.find{grid-template-columns:1fr}.find a+a{padding-left:0;border-left:0}}
+
+/* Footer / contact */
+footer{background:var(--night);color:var(--cream);border-radius:44px 44px 0 0;margin-top:-44px;position:relative;z-index:6;padding:clamp(96px,11vw,150px) 0 max(36px,env(safe-area-inset-bottom))}
+.f-top{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:end}
+.f-h{font-family:var(--serif);font-weight:400;font-size:clamp(48px,7.4vw,112px);line-height:.92;letter-spacing:-.035em;margin:0}
+.f-h i{color:#f7c9ad}
+.contact{display:grid;gap:0;border-top:1px solid var(--cream-15)}
+.contact a,.contact div{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--cream-15);text-decoration:none;font-size:16px}
+.contact span:first-child{color:var(--cream-60);font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding-top:3px}
+.contact a:hover span:last-child{color:var(--ember)}
+.contact span:last-child{text-align:right}
+.wordmark{font-family:var(--serif);font-size:clamp(64px,15.5vw,240px);line-height:.8;letter-spacing:-.05em;color:rgba(246,241,232,.07);white-space:nowrap;margin:clamp(72px,9vw,120px) 0 28px;user-select:none}
+.f-bot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--cream-60);font-size:13px}
+.f-bot a{text-decoration:none}.f-bot a:hover{color:var(--cream)}
+@media (max-width:900px){.f-top{grid-template-columns:1fr}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  .rise,.rv{opacity:1;transform:none;filter:none}
+  .h1 .line>span{transform:none}
+  .hero video{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="American Neighbors Help List Fund, home">
+    <span class="mark" aria-hidden="true">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f08a5d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+    </span>
+    <span class="brand-name">All in Help List<small>A.N.H.L.F.</small></span>
+  </a>
+  <nav class="links" aria-label="Primary">
+    <a class="l" href="#mission">Mission</a>
+    <a class="l" href="#how">How it works</a>
+    <a class="l" href="#find">Find us</a>
+    <a class="l" href="#contact">Contact</a>
+    <a class="btn btn-solid" href="#give">Give</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-label="Introduction" style="padding:0">
+    <video id="heroVid" autoplay muted loop playsinline preload="auto" aria-hidden="true"
+      src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260702_081127_0992a171-d3c6-4978-8213-0ec5df8b6d63.mp4"></video>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="hero-in">
+      <div class="label eyebrow rise" style="transition-delay:.2s">American Neighbors Help List</div>
+      <h1 class="h1">
+        <span class="line"><span style="transition-delay:.3s">A little help,</span></span>
+        <span class="line"><span style="transition-delay:.42s"><i>right on time.</i></span></span>
+      </h1>
+      <div class="hero-row">
+        <p class="lede rise" style="transition-delay:.7s">We pool contributions from neighbors across the country and send random stimulus payments to people living paycheck to paycheck. No red tape between your generosity and someone's rent.</p>
+        <div class="cta rise" style="transition-delay:.85s">
+          <a class="btn btn-solid" href="#give">Give to the fund
+            <span class="dot" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="btn btn-ghost" href="#how"><span>See how it works</span></a>
+        </div>
+      </div>
+      <div class="hero-meta rise" style="transition-delay:1s">
+        <span><b>Nationwide</b> payments</span>
+        <span><b>Woodland Hills,</b> California</span>
+        <span><b>@allinhelplist</b></span>
+      </div>
+    </div>
+  </section>
+
+  <div class="sheet">
+    <section id="mission">
+      <div class="wrap">
+        <div class="mission-grid">
+          <div class="label idx rv">01 &nbsp;Mission</div>
+          <div>
+            <p class="pull rv">Millions of Americans are one surprise bill away from falling behind. <span class="m">We think the fix starts closer to home: neighbors chipping in, so someone who is working hard and still coming up short gets a little breathing room.</span></p>
+            <p class="body-lg rv">American Neighbors Help List Fund (A.N.H.L.F.) collects charitable contributions and turns them into random stimulus payments for people living paycheck to paycheck, wherever they live in the U.S.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="list-sec" id="list" aria-labelledby="list-h">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="label idx rv">02 &nbsp;The list</div>
+          <div>
+            <h2 class="h2 rv" id="list-h">Every paycheck carries <i>a list.</i></h2>
+            <p class="body-lg rv">Rent, groceries, the gas to get to work. When the money runs out before the list does, a payment from the fund helps cross a few lines off.</p>
+          </div>
+        </div>
+        <div class="ledger rv" id="ledger">
+          <div class="ledger-top"><span class="serif">This month&rsquo;s list</span><span class="label">What a paycheck has to stretch across</span></div>
+          <ol>
+            <li><span class="item">Rent, due on the first</span><span class="tick" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></li>
+            <li><span class="item">Groceries for the week</span><span class="tick" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></li>
+            <li><span class="item">A tank of gas to get to work</span><span class="tick" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></li>
+            <li><span class="item">The electric bill</span><span class="tick" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></li>
+            <li><span class="item">School shoes that fit</span><span class="tick" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></li>
+          </ol>
+          <p class="ledger-foot">Everyday costs, shown as examples. Payments arrive at random, so recipients decide for themselves where the help matters most.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" aria-labelledby="how-h">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="label idx rv">03 &nbsp;How it works</div>
+          <h2 class="h2 rv" id="how-h">Simple on purpose. <i>Three steps.</i></h2>
+        </div>
+        <div class="steps">
+          <article class="step rv">
+            <span class="no">01</span>
+            <h3>Neighbors give</h3>
+            <p>People across the country contribute what they can, a one-time gift or something regular.</p>
+          </article>
+          <article class="step rv" style="transition-delay:.1s">
+            <span class="no">02</span>
+            <h3>The fund pools it</h3>
+            <p>Contributions are gathered into one fund, so small gifts add up to payments that make a difference.</p>
+          </article>
+          <article class="step rv" style="transition-delay:.2s">
+            <span class="no">03</span>
+            <h3>Payments go out at random</h3>
+            <p>Stimulus payments are sent at random to people living paycheck to paycheck, nationwide.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="give" style="padding-top:0" aria-label="Give or get on the list">
+      <div class="wrap">
+        <div class="doors">
+          <div class="door give rv">
+            <video autoplay muted loop playsinline preload="none" aria-hidden="true" data-lazy
+              data-src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260324_151826_c7218672-6e92-402c-9e45-f1e0f454bdc4.mp4"></video>
+            <span class="label">For givers</span>
+            <h3>Be the help someone <i class="s">didn&rsquo;t see coming.</i></h3>
+            <p>Call or email us to contribute to the fund. Every gift joins the pool for the next round of payments.</p>
+            <div class="cta">
+              <a class="btn btn-solid" href="tel:+18002345532">Call (800) 234-5532
+                <span class="dot" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </a>
+            </div>
+          </div>
+          <div class="door list rv" style="transition-delay:.1s">
+            <span class="label">Living paycheck to paycheck?</span>
+            <h3>Ask about <i class="s">the help list.</i></h3>
+            <p>Reach out to learn how the fund works and how payments are made. We&rsquo;ll answer your questions directly.</p>
+            <div class="cta">
+              <a class="btn btn-dark" href="mailto:info@allinhelplist.com?subject=Help%20List%20question">Email the fund
+                <span class="dot" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="find" style="padding-top:0;padding-bottom:clamp(140px,15vw,210px)" aria-labelledby="find-h">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="label idx rv">04 &nbsp;Find us</div>
+          <div>
+            <h2 class="h2 rv" id="find-h">Look us up. <i>Ask around.</i></h2>
+            <p class="body-lg rv">We&rsquo;re listed in the places you&rsquo;d check before giving. Read what&rsquo;s there and reach out with any question.</p>
+          </div>
+        </div>
+        <div class="find rv">
+          <a href="https://www.facebook.com/allinhelplist/" target="_blank" rel="noopener">
+            <span class="serif">Facebook <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <small>Updates and photos at @allinhelplist</small>
+          </a>
+          <a href="https://www.yelp.com/biz/american-neighbors-help-list-fund-woodland-hills" target="_blank" rel="noopener">
+            <span class="serif">Yelp <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <small>Our Woodland Hills listing</small>
+          </a>
+          <a href="https://www.bbb.org/us/ca/woodland-hills/profile/not-elsewhere-classified/american-neighbors-help-list-fund-1216-1000055912" target="_blank" rel="noopener">
+            <span class="serif">BBB <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <small>Business profile, Los Angeles &amp; Silicon Valley</small>
+          </a>
+        </div>
+        <p class="note rv">Ratings and listings on third-party sites are maintained by those sites. We&rsquo;re not BBB accredited; see the profile for current details.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div class="f-top">
+      <h2 class="f-h rv" id="contact-h">Neighbors <i>first.</i><br>Always.</h2>
+      <div class="contact rv">
+        <a href="tel:+18002345532"><span>Phone</span><span>(800) 234-5532</span></a>
+        <a href="mailto:info@allinhelplist.com"><span>Email</span><span>info@allinhelplist.com</span></a>
+        <a href="https://maps.google.com/?q=21550+West+Oxnard+Street,+Woodland+Hills,+CA+91367" target="_blank" rel="noopener"><span>Office</span><span>21550 West Oxnard Street<br>Woodland Hills, CA 91367</span></a>
+        <a href="https://www.facebook.com/allinhelplist/" target="_blank" rel="noopener"><span>Social</span><span>@allinhelplist</span></a>
+      </div>
+    </div>
+    <div class="wordmark" aria-hidden="true">All in Help List</div>
+    <div class="f-bot">
+      <span>&copy; <span id="yr">2026</span> American Neighbors Help List Fund (A.N.H.L.F.)</span>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // entrance
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){ document.body.classList.add('ready'); }); });
+  setTimeout(function(){ document.body.classList.add('ready'); }, 120);
+
+  // hero video fade-in
+  var v = document.getElementById('heroVid');
+  function on(){ v.classList.add('on'); }
+  if (v.readyState >= 2) on(); else v.addEventListener('loadeddata', on, {once:true});
+  setTimeout(on, 2500);
+
+  // nav background
+  var nav = document.getElementById('nav');
+  function onScroll(){ nav.classList.toggle('scrolled', scrollY > 60); }
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // reveals
+  var els = document.querySelectorAll('.rv');
+  if (!('IntersectionObserver' in window) || reduce){ els.forEach(function(e){ e.classList.add('in'); }); }
+  else {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); }, {threshold:.15});
+    els.forEach(function(e){ io.observe(e); });
+  }
+
+  // ledger: cross items off one by one
+  var items = document.querySelectorAll('#ledger li');
+  function crossAll(){ items.forEach(function(li,i){ setTimeout(function(){ li.classList.add('done'); }, reduce ? 0 : 500 + i*420); }); }
+  if (!('IntersectionObserver' in window) || reduce) crossAll();
+  else {
+    var lo = new IntersectionObserver(function(es){ if(es[0].isIntersecting){ crossAll(); lo.disconnect(); } }, {threshold:.45});
+    lo.observe(document.getElementById('ledger'));
+  }
+
+  // lazy second video
+  var lv = document.querySelector('video[data-lazy]');
+  if (lv && 'IntersectionObserver' in window){
+    var vo = new IntersectionObserver(function(es){ if(es[0].isIntersecting){ lv.src = lv.dataset.src; lv.play && lv.play().catch(function(){}); vo.disconnect(); } }, {rootMargin:'400px'});
+    vo.observe(lv);
+  } else if (lv) { lv.src = lv.dataset.src; }
+})();
+</script>
+</body>
+</html>
