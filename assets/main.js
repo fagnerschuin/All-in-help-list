@@ -63,7 +63,7 @@
     mb.addEventListener('click', function(){ setMenu(!nav.classList.contains('open')); });
     nav.querySelectorAll('.links a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
     addEventListener('keydown', function(e){ if (e.key === 'Escape' && nav.classList.contains('open')){ setMenu(false); mb.focus(); } });
-    addEventListener('resize', function(){ if (innerWidth > 860) setMenu(false); });
+    addEventListener('resize', function(){ if (innerWidth > 980) setMenu(false); });
   }
 
   // reveals
