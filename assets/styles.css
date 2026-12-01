@@ -148,7 +148,11 @@ section{padding:clamp(96px,12vw,168px) 0}
 .rec .who{font-family:var(--serif);font-size:clamp(24px,2.6vw,38px);line-height:1.05;letter-spacing:-.02em}
 .rec .amt{font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.6vw,38px);color:#f6c3c9;letter-spacing:-.02em}
 .rec .memo{grid-column:1/-1;font-size:13px;color:var(--cream-60)}
+.rec-grid.three{grid-template-columns:repeat(3,1fr)}
+.rec-grid.three .who,.rec-grid.three .amt{font-size:clamp(22px,2vw,30px)}
+@media (max-width:860px){.rec-grid.three{grid-template-columns:1fr 1fr}.rec-grid.three .rec:last-child{grid-column:1/-1;aspect-ratio:16/9}}
 @media (max-width:560px){.rec-grid{grid-template-columns:1fr}.rec{aspect-ratio:4/3.6}}
+@media (max-width:560px){.rec-grid.three .rec:last-child{grid-column:auto;aspect-ratio:4/3.6}}
 
 /* Two doors */
 .doors{display:grid;grid-template-columns:1fr 1fr;gap:20px}
